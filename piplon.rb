@@ -5,21 +5,21 @@
 class Piplon < Formula
   desc "Independent blackbox probe for LLM provider APIs"
   homepage "https://github.com/piplon-sh/piplon"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.0/piplon_0.1.0_darwin_amd64.tar.gz"
-      sha256 "43fefd9e95e37f2d7b15a14015b1185759c2483079e0c05adc3e38e82b91294f"
+      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.1/piplon_0.1.1_darwin_amd64.tar.gz"
+      sha256 "a2c2657e520fdc950164a418e85a62b568884a2a31abcda9d56049578d2369b2"
 
       define_method(:install) do
         bin.install "piplon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.0/piplon_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1f29d936763e28d667ab62ef1da8c432c87be7d9f7fe858c374bf5cf52e18b41"
+      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.1/piplon_0.1.1_darwin_arm64.tar.gz"
+      sha256 "6f7d2bd71f47cc66ded8d1c599ce2b499d338df6c903c78ef81c46f608833a05"
 
       define_method(:install) do
         bin.install "piplon"
@@ -29,15 +29,15 @@ class Piplon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.0/piplon_0.1.0_linux_amd64.tar.gz"
-      sha256 "fcd58fc968cf29e2a7821f656a19dd7a8d75a8a7cf5c4237a0f2b56747e4fe38"
+      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.1/piplon_0.1.1_linux_amd64.tar.gz"
+      sha256 "69876886361cffce41265f8d7d434b9283c37a52801354cfcc403912bc70ae56"
       define_method(:install) do
         bin.install "piplon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.0/piplon_0.1.0_linux_arm64.tar.gz"
-      sha256 "6204415a952abd550c15fe7af94e6cf5aeb7ed2e6475207b5757128241a6d897"
+      url "https://github.com/piplon-sh/piplon/releases/download/v0.1.1/piplon_0.1.1_linux_arm64.tar.gz"
+      sha256 "b58d1b223a42d26d7cb7487ad62750eae702b502b380a1e61c5968007b16406a"
       define_method(:install) do
         bin.install "piplon"
       end
